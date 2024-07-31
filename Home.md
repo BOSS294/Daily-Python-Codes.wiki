@@ -146,4 +146,3 @@ Functions are a fundamental part of Python programming, enabling modular, readab
 
 ---
 
-Feel free to use this guide as a reference for creating and working with functions in Python. Happy coding!
